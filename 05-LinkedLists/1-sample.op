@@ -1,0 +1,99 @@
+Movie inserted at first
+Movie inserted at last
+-----------------------------------------------
+|Rating	|Release Date	|Title
+-----------------------------------------------
+|8.21	|20/01/2001	|Movie 2
+-----------------------------------------------
+Movie inserted at first
+Movie inserted at last
+-----------------------------------------------
+|Rating	|Release Date	|Title
+-----------------------------------------------
+|7.83	|05/04/2018	|Movie 0
+|8.30	|21/06/1989	|Movie 1
+|8.21	|20/01/2001	|Movie 2
+|7.55	|21/05/2004	|Movie 4
+-----------------------------------------------
+Movie 3 not found
+Movie inserted after Movie 2
+Movie inserted before Movie 3
+Movie inserted at last
+-----------------------------------------------
+|Rating	|Release Date	|Title
+-----------------------------------------------
+|8.21	|09/11/2023	|Movie 3
+-----------------------------------------------
+Movie inserted before Movie 0
+Movie inserted after Movie 5
+Movie inserted after Movie 2
+Movie inserted before Movie 2
+Insertion failed
+Insertion failed
+-----------------------------------------------
+|Rating	|Release Date	|Title
+-----------------------------------------------
+|8.07	|21/03/2003	|Movie -1
+|7.83	|05/04/2018	|Movie 0
+|8.30	|21/06/1989	|Movie 1
+|8.25	|26/07/1989	|Movie 1.0
+|8.21	|20/01/2001	|Movie 2
+|7.91	|21/05/2021	|Movie 2.0
+|9.21	|02/12/2022	|Movie 2
+|8.21	|09/11/2023	|Movie 3
+|7.55	|21/05/2004	|Movie 4
+|7.82	|23/02/2005	|Movie 5
+|7.41	|15/10/2023	|Movie 6
+-----------------------------------------------
+First Movie deleted
+Last movie deleted
+Movie 2 deleted
+Movie 0 deleted
+Movie 5 deleted
+Last movie deleted
+Last movie deleted
+Deletion failed
+Last movie deleted
+First Movie deleted
+-----------------------------------------------
+|Rating	|Release Date	|Title
+-----------------------------------------------
+|8.25	|26/07/1989	|Movie 1.0
+|7.91	|21/05/2021	|Movie 2.0
+-----------------------------------------------
+Movie 2.0 deleted
+Last movie deleted
+-----------------------------------------------
+|Rating	|Release Date	|Title
+-----------------------------------------------
+List is empty
+-----------------------------------------------
+Deletion failed
+Deletion failed
+something not found
+Insertion failed
+Deletion failed
+Insertion failed
+Movie inserted at last
+Movie inserted before Movie 5
+Movie inserted after Movie 5
+Movie inserted after Movie 1
+-----------------------------------------------
+|Rating	|Release Date	|Title
+-----------------------------------------------
+|7.74	|21/03/2003	|Movie 1
+|7.91	|21/05/2021	|Movie 2
+|8.42	|23/02/2005	|Movie 5
+|7.41	|15/10/2023	|Movie 6
+-----------------------------------------------
+Movie titles in the movie list in reverse order:
+Movie 6
+Movie 5
+Movie 2
+Movie 1
+Movie with highest average rating:
+-----------------------------------------------
+|Rating	|Release Date	|Title
+-----------------------------------------------
+|8.42	|23/02/2005	|Movie 5
+-----------------------------------------------

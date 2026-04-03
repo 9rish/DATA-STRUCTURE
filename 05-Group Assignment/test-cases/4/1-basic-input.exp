@@ -1,0 +1,109 @@
+------------------------------------------------
+Computer2
+
+CPU:
+Name: i5-1135g7
+Clock Speed: 2.40
+Cores: 6
+Threads: 12
+Price: 150.00
+
+GPU:
+Name: gtx 750ti
+VRAM: 4
+Price: 75.00
+
+RAM:
+Capacity in GB: 16
+Speed in GHz: 3.60
+Generation: DDR4
+Price: 75.00
+
+Storage:
+Type: SSD
+Capacity in GB: 500
+Speed in MB/s: 4800
+Price: 50.00
+
+Power Supply:
+Wattage: 600
+Efficiency in percentage: 85.00
+Price: 50.00
+
+Total Price of Computer: 400.00
+
+------------------------------------------------
+Computer1
+
+CPU:
+Name: ryzen 3 2200g
+Clock Speed: 3.60
+Cores: 4
+Threads: 8
+Price: 125.00
+
+GPU:
+Name: gtx 750ti
+VRAM: 4
+Price: 75.00
+
+RAM:
+Capacity in GB: 16
+Speed in GHz: 3.60
+Generation: DDR4
+Price: 75.00
+
+Storage:
+Type: SSD
+Capacity in GB: 500
+Speed in MB/s: 4800
+Price: 50.00
+
+Power Supply:
+Wattage: 600
+Efficiency in percentage: 85.00
+Price: 150.00
+
+Total Price of Computer: 475.00
+
+------------------------------------------------
+Computer3
+
+CPU:
+Name: i5-1135g7
+Clock Speed: 2.40
+Cores: 6
+Threads: 12
+Price: 150.00
+
+GPU:
+Name: gtx 750ti
+VRAM: 4
+Price: 75.00
+
+RAM:
+Capacity in GB: 16
+Speed in GHz: 3.60
+Generation: DDR4
+Price: 75.00
+
+Storage:
+Type: HDD
+Capacity in GB: 2000
+Speed in MB/s: 480
+Price: 150.00
+
+Power Supply:
+Wattage: 600
+Efficiency in percentage: 85.00
+Price: 100.00
+
+Total Price of Computer: 550.00
+
+------------------------------------------------
+|Computer Number        |Computer Cost
+------------------------------------------------
+|Computer2              |$400.00
+|Computer1              |$475.00
+|Computer3              |$550.00
+------------------------------------------------

@@ -1,0 +1,36 @@
+insert-first
+Movie 1
+21-jun-1989
+4
+8.9 5.7 8.7 9.89
+insert-last
+Movie 2
+20-jan-2001
+5
+8.9 7.865 5.7 8.7 9.89
+insert-first
+Movie 0
+05-apr-2018
+4
+8.94 6.7 8.798 6.89
+insert-last
+Movie 4
+21-may-2004
+5
+4.9 7.565 8.7 8.7 7.89
+insert-last
+Movie 5
+23-feb-2005
+5
+8.9 5.865 5.709 8.712 9.89
+insert-last
+Movie 6
+21-jul-1989
+4
+7.545 8.47 8.734 9.6
+insert-first
+Movie 1.0
+26-jul-1989
+3
+7.545 8.47 8.734
+exit

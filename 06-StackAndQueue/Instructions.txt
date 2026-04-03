@@ -1,0 +1,14 @@
+Assignment 6
+
+Download and extract the assignment files.
+There are 5 questions, numbered 1.c, 2.c, ..., 5.c.
+For each question, complete the functions in stack-queue.c as instructed in the question file.
+Do not edit the question files, stack.h, and queue.h.
+Once completed, upload your stack-queue.c file.
+
+Submission deadline: 29th April 2024, 10:00PM
+
+Command to compile the code for question 1:
+gcc stack-queue.c 1.c -o 1
+Command to run the code for question 1 with input file 1-sample.ip:
+./1 < 1-sample.ip

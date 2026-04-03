@@ -1,0 +1,61 @@
+50 inserted
+30 inserted
+20 inserted
+80 inserted
+35 inserted
+50 inserted
+45 inserted
+5 inserted
+15 inserted
+70 inserted
+60 inserted
+65 inserted
+90 inserted
+55 inserted
+1 inserted
+58 inserted
+5 inserted
+1 5 5 15 20 30 35 45 50 50 55 58 60 65 70 80 90 
+35 found
+50 30 20 5 1 15 5 35 45 80 50 70 60 55 58 65 90 
+7
+1
+90
+1 5 15 5 20 45 35 30 58 55 65 60 70 50 90 80 50 
+32 not found
+65 deleted
+15 deleted
+7
+50 30 20 5 1 5 35 45 80 50 70 60 55 58 90 
+48 inserted
+36 inserted
+35 deleted
+32 inserted
+34 inserted
+34 inserted
+33 inserted
+75 inserted
+79 inserted
+50 30 20 5 1 5 45 36 32 34 33 34 48 80 50 70 60 55 58 75 79 90 
+30 deleted
+50 32 20 5 1 5 45 36 34 33 34 48 80 50 70 60 55 58 75 79 90 
+7
+30 not found
+1 deleted
+5 5 20 32 33 34 34 36 45 48 50 50 55 58 60 70 75 79 80 90 
+5
+90
+5 found
+50 deleted
+50 32 20 5 5 45 36 34 33 34 48 80 70 60 55 58 75 79 90 
+6
+5 deleted
+5 20 32 33 34 34 36 45 48 50 55 58 60 70 75 79 80 90 
+5 found
+27 not found, can't be deleted
+70 deleted
+70 not found
+50 32 20 5 45 36 34 33 34 48 80 75 60 55 58 79 90 
+5 20 33 34 34 36 48 45 32 58 55 60 79 75 90 80 50 
+5 20 32 33 34 34 36 45 48 50 55 58 60 75 79 80 90 
+6

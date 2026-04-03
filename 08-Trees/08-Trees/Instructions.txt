@@ -1,0 +1,14 @@
+Assignment 8
+
+Download and extract the assignment files.
+There are 3 questions, numbered 1.c, 2.c and 3.c.
+For each question, complete the functions in tree.c as instructed in the question file.
+Do not edit the question files and tree.h.
+Once completed, upload your tree.c file.
+
+Submission deadline: 22nd May 2024, 10:00PM
+
+Command to compile the code for question 1:
+gcc tree.c 1.c -o 1
+Command to run the code for question 1 with input file 1-sample.ip:
+./1 < 1-sample.ip

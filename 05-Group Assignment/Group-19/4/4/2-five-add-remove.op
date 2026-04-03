@@ -1,0 +1,48 @@
+Enter Playlist name : 
+1. Add song to playlist
+2. Remove song from playlist
+3. Display playlist
+4. Exit
+Enter your choice: Enter song title: Enter artist: Enter duration (in seconds): 
+1. Add song to playlist
+2. Remove song from playlist
+3. Display playlist
+4. Exit
+Enter your choice: Enter song title: Enter artist: Enter duration (in seconds): 
+1. Add song to playlist
+2. Remove song from playlist
+3. Display playlist
+4. Exit
+Enter your choice: Enter song title: Enter artist: Enter duration (in seconds): 
+1. Add song to playlist
+2. Remove song from playlist
+3. Display playlist
+4. Exit
+Enter your choice: Enter song title: Enter artist: Enter duration (in seconds): 
+1. Add song to playlist
+2. Remove song from playlist
+3. Display playlist
+4. Exit
+Enter your choice: Enter song title: Enter artist: Enter duration (in seconds): 
+1. Add song to playlist
+2. Remove song from playlist
+3. Display playlist
+4. Exit
+Enter your choice: Enter the title of the song to remove: Song removed from the playlist.
+
+1. Add song to playlist
+2. Remove song from playlist
+3. Display playlist
+4. Exit
+Enter your choice: Playlist: testtwo
+Songs:
+1. Title: song1, Artist: artist1, Duration: 1 seconds
+2. Title: song2, Artist: artist2, Duration: 2 seconds
+3. Title: song3, Artist: artist3, Duration: 3 seconds
+4. Title: song4, Artist: artist4, Duration: 4 seconds
+
+1. Add song to playlist
+2. Remove song from playlist
+3. Display playlist
+4. Exit
+Enter your choice: Exiting...

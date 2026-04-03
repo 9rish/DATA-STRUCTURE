@@ -1,0 +1,109 @@
+------------------------------------------------
+Computer2
+
+CPU:
+Name: cpu1
+Clock Speed: 1.0
+Cores: 1
+Threads: 1
+Price: 50.00
+
+GPU:
+Name: gpu1
+VRAM: 1
+Price: 50.00
+
+RAM:
+Capacity in GB: 1
+Speed in GHz: 1
+Generation: 1
+Price: 50.00
+
+Storage:
+Type: SSD
+Capacity in GB: 1
+Speed in MB/s: 1
+Price: 10.00
+
+Power Supply:
+Wattage: 100
+Efficiency in percentage: 50
+Price: 10.00
+
+Total Price of Computer: 170.00
+
+------------------------------------------------
+Computer1
+
+CPU:
+Name: cpu2
+Clock Speed: 1.0
+Cores: 1
+Threads: 1
+Price: 50.00
+
+GPU:
+Name: gpu2
+VRAM: 1
+Price: 50.00
+
+RAM:
+Capacity in GB: 1
+Speed in GHz: 1
+Generation: 1
+Price: 50.00
+
+Storage:
+Type: SSD
+Capacity in GB: 1
+Speed in MB/s: 1
+Price: 10.00
+
+Power Supply:
+Wattage: 100
+Efficiency in percentage: 50.00
+Price: 10.00
+
+Total Price of Computer: 170.00
+
+------------------------------------------------
+Computer3
+
+CPU:
+Name: cpu3
+Clock Speed: 1.0
+Cores: 1
+Threads: 1
+Price: 50.00
+
+GPU:
+Name: gpu3
+VRAM: 1
+Price: 50.00
+
+RAM:
+Capacity in GB: 1
+Speed in GHz: 1
+Generation: 1
+Price: 50.00
+
+Storage:
+Type: SDD
+Capacity in GB: 1
+Speed in MB/s: 1
+Price: 10.00
+
+Power Supply:
+Wattage: 100
+Efficiency in percentage: 50.00
+Price: 10.00
+
+Total Price of Computer: 170.00
+
+------------------------------------------------
+|Computer Number        |Computer Cost
+------------------------------------------------
+|Computer2              |$170.00
+|Computer1              |$170.00
+|Computer3              |$170.00
+------------------------------------------------

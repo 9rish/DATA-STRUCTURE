@@ -1,0 +1,62 @@
+insert-key 50
+insert-key 30
+insert-key 20
+insert-key 80
+insert-key 35
+insert-key 50
+insert-key 45
+insert-key 5
+insert-key 15
+insert-key 70
+insert-key 60
+insert-key 65
+insert-key 90
+insert-key 55
+insert-key 1
+insert-key 58
+insert-key 5
+in-order
+search-key 35
+pre-order
+get-height
+find-min
+find-max
+post-order
+search-key 32
+delete-key 65
+delete-key 15
+get-height
+pre-order
+insert-key 48
+insert-key 36
+delete-key 35
+insert-key 32
+insert-key 34
+insert-key 34
+insert-key 33
+insert-key 75
+insert-key 79
+pre-order
+delete-key 30
+pre-order
+get-height
+search-key 30
+delete-key 1
+in-order
+find-min
+find-max
+search-key 5
+delete-key 50
+pre-order
+get-height
+delete-key 5
+in-order
+search-key 5
+delete-key 27
+delete-key 70
+search-key 70
+pre-order
+post-order
+in-order
+get-height
+exit

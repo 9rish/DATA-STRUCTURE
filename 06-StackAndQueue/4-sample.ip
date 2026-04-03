@@ -1,0 +1,23 @@
+enqueue 10
+dequeue
+dequeue
+enqueue 5
+enqueue 15
+enqueue 25
+enqueue 45
+enqueue 12
+dequeue
+enqueue 28
+enqueue 50
+dequeue
+dequeue
+enqueue 36
+dequeue
+dequeue
+dequeue
+dequeue
+dequeue
+enqueue 40
+dequeue
+dequeue
+exit

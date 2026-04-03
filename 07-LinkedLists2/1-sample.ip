@@ -1,0 +1,81 @@
+print-movies
+new-movie
+Movie 1
+21-jun-1989
+new-movie
+Movie 2
+20-jan-2001
+new-movie
+Movie 1.0
+05-apr-2018
+new-movie
+Movie 4
+21-may-2004
+new-movie
+Movie 3
+09-nov-2023
+new-movie
+Movie 2
+02-dec-2022
+new-movie
+Movie 5
+23-feb-2005
+new-movie
+Movie -1
+21-mar-2003
+new-movie
+Movie 6
+15-oct-2023
+new-movie
+Movie 2.0
+21-may-2021
+new-movie
+Movie 1.0
+26-jul-1989
+new-movie
+Movie 2.0
+16-oct-2010
+new-movie
+Movie 1.0
+05-may-1999
+print-movies
+find-movies Movie 1
+find-movies Movie 1.0
+find-movies Movie
+rate-movie Movie 1.0
+11
+user1 6.9
+rate-movie Movie 1.0
+11
+user2 8.786
+print-ratings Movie 1.0
+11
+rate-movie Movie 6
+9
+user2 5.8
+rate-movie Movie 2
+6
+user2 7.9
+rate-movie Movie 2
+2
+user3 4.2
+rate-movie Movie 2
+2
+user6 7.6
+rate-movie Movie 2
+2
+user7 6.109
+rate-movie Movie 2
+2
+user10 5.876
+print-ratings Movie 2
+2
+rate-movie Movie 2
+2
+user7 9
+print-ratings Movie 2
+2
+print-ratings Movie 1
+1
+print-movies
+exit

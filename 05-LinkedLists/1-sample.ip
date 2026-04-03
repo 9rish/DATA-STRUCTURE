@@ -1,0 +1,120 @@
+insert-first
+Movie 1
+21-jun-1989
+4
+8.9 5.7 8.7 9.89
+insert-last
+Movie 2
+20-jan-2001
+5
+8.9 7.865 5.7 8.7 9.89
+find-movie Movie 2
+insert-first
+Movie 0
+05-apr-2018
+4
+8.94 6.7 8.798 6.89
+insert-last
+Movie 4
+21-may-2004
+5
+4.9 7.565 8.7 8.7 7.89
+print-list
+find-movie Movie 3
+insert-after Movie 2
+Movie 3
+09-nov-2023
+4
+7.565 6.7 8.7 9.89
+insert-before Movie 3
+Movie 2
+02-dec-2022
+4
+8.565 9.7 8.7 9.89
+insert-last
+Movie 5
+23-feb-2005
+5
+8.9 5.865 5.709 8.712 9.89
+find-movie Movie 3
+insert-before Movie 0
+Movie -1
+21-mar-2003
+6
+8.9 5.865 9.34 5.709 8.712 9.89
+insert-after Movie 5
+Movie 6
+15-oct-2023
+4
+7.55 6.47 8.734 6.89
+insert-after Movie 2
+Movie 2.0
+21-may-2021
+4
+7.545 8.47 8.734 6.89
+insert-before Movie 2
+Movie 1.0
+26-jul-1989
+3
+7.545 8.47 8.734
+insert-before Movie 20
+Movie 1.0
+26-jul-1989
+3
+7.545 8.47 8.734
+insert-after Movie 10
+Movie 1.0
+26-jul-1989
+3
+7.545 8.47 8.734
+print-list
+delete-first
+delete-last
+delete-movie Movie 2
+delete-movie Movie 0
+delete-movie Movie 5
+delete-last
+delete-last
+delete-movie Movie 10
+delete-last
+delete-first
+print-list
+delete-movie Movie 2.0
+delete-last
+print-list
+delete-movie Movie 2
+delete-first
+find-movie something
+insert-after something
+Movie 6
+15-oct-2023
+4
+7.55 6.47 8.734 6.89
+delete-last
+insert-before something
+Movie 6
+15-oct-2023
+4
+7.55 6.47 8.734 6.89
+insert-last
+Movie 5
+23-feb-2005
+5
+8.9 8.865 5.709 8.712 9.89
+insert-before Movie 5
+Movie 1
+21-mar-2003
+6
+8.9 5.865 9.34 5.709 8.712 7.89
+insert-after Movie 5
+Movie 6
+15-oct-2023
+4
+7.55 6.47 8.734 6.89
+insert-after Movie 1
+Movie 2
+21-may-2021
+4
+7.545 8.47 8.734 6.89
+print-list
+exit
